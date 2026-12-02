@@ -16,7 +16,11 @@
     "date_reviewed": "12/01/2026",
     "star_rating": 5,
     "message": "I am completely delighted with this magical creature! It is everything described and more! The packaging was excellent and it arrived more quickly than expected. I will definitely keep my eye on this shop for more amazing items. Thank you!",
-    "order_id": "4234814117"
+    "order_id": "4234814117",
+    "product": {
+      "name": "Vintage Dala Horse",
+      "img": "https://i.etsystatic.com/13022230/r/il/71674f/8067244214/il_300x300.8067244214_3go5.jpg"
+    }
   },
   {
     "reviewer": "",
@@ -46,7 +50,7 @@
     "product": {
       "name": "Dala Horse Red, Hand-Painted in Dalarna Sweden - Dalapferd",
       "url": "https://www.dalaart.com/product/traditional-dala-horse-in-red-xw1g3",
-      "img": "https://cdn.prod.website-files.com/62f8f6d8fdef23d2efb4d311/6a99d80a17c8e400a5f6a4dc_il_fullxfull.2940130243_k7qd.avif"
+      "img": "https://cdn.prod.website-files.com/62f8f6d8fdef23d2efb4d311/6a931a6afda54184910b1843_il_fullxfull.2940130243_k7qd.webp"
     }
   },
   {
