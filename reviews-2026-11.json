@@ -1,5 +1,86 @@
 [
   {
+    "reviewer": "",
+    "date_reviewed": "12/01/2026",
+    "star_rating": 5,
+    "message": "Perfect gift item.  Great quality.",
+    "order_id": "4234986470",
+    "product": {
+      "name": "Dala Horse Green, Hand-Painted in Dalarna Sweden",
+      "url": "https://www.dalaart.com/product/dala-horse-green-hand-painted-in-dalarna-sweden-light-or-dark-green",
+      "img": "https://cdn.prod.website-files.com/62f8f6d8fdef23d2efb4d311/6a9323d50f3eabab0488743e_il_fullxfull.8429198625_kmds.webp"
+    }
+  },
+  {
+    "reviewer": "",
+    "date_reviewed": "12/01/2026",
+    "star_rating": 5,
+    "message": "I am completely delighted with this magical creature! It is everything described and more! The packaging was excellent and it arrived more quickly than expected. I will definitely keep my eye on this shop for more amazing items. Thank you!",
+    "order_id": "4234814117"
+  },
+  {
+    "reviewer": "",
+    "date_reviewed": "12/01/2026",
+    "star_rating": 5,
+    "message": "Beautiful piece of art and a great gift",
+    "order_id": "4225468015",
+    "product": {
+      "name": "Vintage Dark Blue Dala Horses, 1950s, 14-15 cm",
+      "url": "https://www.dalaart.com/product/vintage-dala-horses-1538",
+      "img": "https://cdn.prod.website-files.com/62f8f6d8fdef23d2efb4d311/670f8f2673e656e929a1735e_1-7.jpg"
+    }
+  },
+  {
+    "reviewer": "",
+    "date_reviewed": "12/01/2026",
+    "star_rating": 4,
+    "message": "This Dala horse is well made and as advertised.  It could have used a bit more sanding, as the surface is a little rough for painting",
+    "order_id": "4216285552"
+  },
+  {
+    "reviewer": "",
+    "date_reviewed": "11/29/2026",
+    "star_rating": 5,
+    "message": "The Dala horse I ordered was to replace one that has been lost for about 2 years (and will probably turn up now that I purchased a replacement). The quality is excellent and it is an exact match to the genuine ones that I have had for more than 50 years. Shipping was free and fast, and the seller kept me informed of what was happening.\r\n\r\nI would definitely buy from this seller again.",
+    "order_id": "4240573740",
+    "product": {
+      "name": "Dala Horse Red, Hand-Painted in Dalarna Sweden - Dalapferd",
+      "url": "https://www.dalaart.com/product/traditional-dala-horse-in-red-xw1g3",
+      "img": "https://cdn.prod.website-files.com/62f8f6d8fdef23d2efb4d311/6a99d80a17c8e400a5f6a4dc_il_fullxfull.2940130243_k7qd.avif"
+    }
+  },
+  {
+    "reviewer": "",
+    "date_reviewed": "11/29/2026",
+    "star_rating": 5,
+    "message": "Nice addition to my darker green version of the horse.",
+    "order_id": "4220811607",
+    "product": {
+      "name": "Dala Horse Green, Hand-Painted in Dalarna Sweden",
+      "url": "https://www.dalaart.com/product/dala-horse-green-hand-painted-in-dalarna-sweden-light-or-dark-green",
+      "img": "https://cdn.prod.website-files.com/62f8f6d8fdef23d2efb4d311/6a9323d50f3eabab0488743e_il_fullxfull.8429198625_kmds.webp"
+    }
+  },
+  {
+    "reviewer": "",
+    "date_reviewed": "11/29/2026",
+    "star_rating": 5,
+    "message": "Such a cute item.  Well done and exactly as described.",
+    "order_id": "4237347894",
+    "product": {
+      "name": "Traditional Blue Dala Horse, Hand-Painted in Dalarna Sweden",
+      "url": "https://www.dalaart.com/product/traditional-blue-dala-horse-hand-painted-in-dalarna-sweden",
+      "img": "https://cdn.prod.website-files.com/62f8f6d8fdef23d2efb4d311/6afcddccb36880fafec5da37_il_1588xN.8465506301_3fc5.avif"
+    }
+  },
+  {
+    "reviewer": "",
+    "date_reviewed": "11/28/2026",
+    "star_rating": 5,
+    "message": "Exactly what I ordered!! So excited to give this as a gift !",
+    "order_id": "4242431899"
+  },
+  {
     "reviewer": "meka4x4",
     "date_reviewed": "11/24/2026",
     "star_rating": 5,
