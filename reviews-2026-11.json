@@ -1,6 +1,18 @@
 [
   {
     "reviewer": "",
+    "date_reviewed": "12/02/2026",
+    "star_rating": 5,
+    "message": "Arrived as expected and they are exactly what I had hoped for!",
+    "order_id": "4241279412",
+    "product": {
+      "name": "Dala Horse Green, Hand-Painted in Dalarna Sweden",
+      "url": "https://www.dalaart.com/product/dala-horse-green-hand-painted-in-dalarna-sweden-light-or-dark-green",
+      "img": "https://cdn.prod.website-files.com/62f8f6d8fdef23d2efb4d311/6a9323d50f3eabab0488743e_il_fullxfull.8429198625_kmds.webp"
+    }
+  },
+  {
+    "reviewer": "",
     "date_reviewed": "12/01/2026",
     "star_rating": 5,
     "message": "Perfect gift item.  Great quality.",
