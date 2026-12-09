@@ -1,6 +1,18 @@
 [
   {
     "reviewer": "",
+    "date_reviewed": "12/08/2026",
+    "star_rating": 5,
+    "message": "As pictured. Well packaged. Arrived in good time.",
+    "order_id": "4251548876",
+    "product": {
+      "name": "Dala Horse Christmas Ornament Set, Hand-Painted in Dalarna Sweden",
+      "url": "https://www.dalaart.com/product/dala-horse-christmas-ornaments-set",
+      "img": "https://cdn.prod.website-files.com/62f8f6d8fdef23d2efb4d311/6afcda89f29b8a6057a957bd_il_fullxfull.8786012876_2cwf.avif"
+    }
+  },
+  {
+    "reviewer": "",
     "date_reviewed": "12/04/2026",
     "star_rating": 5,
     "message": "Absolutely beautiful and whimsical. Very happy, will be a repeat customer !",
