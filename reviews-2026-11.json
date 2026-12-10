@@ -1,6 +1,42 @@
 [
   {
     "reviewer": "",
+    "date_reviewed": "12/10/2026",
+    "star_rating": 5,
+    "message": "Great service and timely delivery",
+    "order_id": "4248805809",
+    "product": {
+      "name": "Dala Horse Yellow and White",
+      "url": "https://www.dalaart.com/product/dala-horse-yellow-white-hand-painted-in-dalarna-sweden",
+      "img": "https://cdn.prod.website-files.com/62f8f6d8fdef23d2efb4d311/6a932936e47c4cc70fe084b7_il_fullxfull.8426761729_32af.webp"
+    }
+  },
+  {
+    "reviewer": "",
+    "date_reviewed": "12/09/2026",
+    "star_rating": 5,
+    "message": "I love it! Well crafted and safe delivery from Sweden.",
+    "order_id": "4254804764",
+    "product": {
+      "name": "Dala Horse Yellow and White",
+      "url": "https://www.dalaart.com/product/dala-horse-yellow-white-hand-painted-in-dalarna-sweden",
+      "img": "https://cdn.prod.website-files.com/62f8f6d8fdef23d2efb4d311/6a932936e47c4cc70fe084b7_il_fullxfull.8426761729_32af.webp"
+    }
+  },
+  {
+    "reviewer": "",
+    "date_reviewed": "12/09/2026",
+    "star_rating": 5,
+    "message": "Made a nice gift for my sister who shows horses.",
+    "order_id": "4249327377",
+    "product": {
+      "name": "Traditional Blue Dala Horse, Hand-Painted in Dalarna Sweden",
+      "url": "https://www.dalaart.com/product/traditional-blue-dala-horse-hand-painted-in-dalarna-sweden",
+      "img": "https://cdn.prod.website-files.com/62f8f6d8fdef23d2efb4d311/6afcddccb36880fafec5da37_il_1588xN.8465506301_3fc5.avif"
+    }
+  },
+  {
+    "reviewer": "",
     "date_reviewed": "12/08/2026",
     "star_rating": 5,
     "message": "As pictured. Well packaged. Arrived in good time.",
