@@ -1,6 +1,18 @@
 [
   {
     "reviewer": "",
+    "date_reviewed": "12/22/2026",
+    "star_rating": 5,
+    "message": "Beautiful workmanship.  I love that it came from Sweden. :)",
+    "order_id": "4274723456",
+    "product": {
+      "name": "Dala Horse Navy Blue, Hand-Painted in Dalarna Sweden",
+      "url": "https://www.dalaart.com/product/dala-horse-navy-blue-hand-painted-in-dalarna-sweden",
+      "img": "https://cdn.prod.website-files.com/62f8f6d8fdef23d2efb4d311/6a932150d4e614d32fdc2c13_il_fullxfull.3541757654_jcz3-1.avif"
+    }
+  },
+  {
+    "reviewer": "",
     "date_reviewed": "12/21/2026",
     "star_rating": 5,
     "message": "It came quickly and well packaged. It also included a description of the significance of the dala horse for each one I ordered, which I found a nice touch and good attention to detail.",
