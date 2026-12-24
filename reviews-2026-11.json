@@ -1,6 +1,18 @@
 [
   {
     "reviewer": "",
+    "date_reviewed": "12/23/2026",
+    "star_rating": 5,
+    "message": "Excellent little Dala horse! Very sweet customer service, this is my second time ordering from them and they reached out just to say thank you. I’ll order from them again!",
+    "order_id": "4273757890",
+    "product": {
+      "name": "Dala Horse Red, Hand-Painted in Dalarna Sweden - Dalapferd",
+      "url": "https://www.dalaart.com/product/traditional-dala-horse-in-red-xw1g3",
+      "img": "https://cdn.prod.website-files.com/62f8f6d8fdef23d2efb4d311/6a931a6afda54184910b1843_il_fullxfull.2940130243_k7qd.webp"
+    }
+  },
+  {
+    "reviewer": "",
     "date_reviewed": "12/22/2026",
     "star_rating": 5,
     "message": "Beautiful workmanship.  I love that it came from Sweden. :)",
